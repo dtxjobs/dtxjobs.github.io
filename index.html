@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DTXJobs: Dallas Texas jobs</title>
+<style>
+@font-face{font-family:Montserrat;src:url("fonts/Montserrat-Variable.ttf");font-weight:100 900}
+@font-face{font-family:Roboto;src:url("fonts/Roboto-Variable.ttf");font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#fff;font-family:Montserrat,system-ui,sans-serif}
+/* stand-in until the Orchestrator sends a Dallas photo (bg-dallas.jpg) */
+body::before{content:"";position:fixed;inset:-40px;background:url(bg-dallas.jpg) center/cover;filter:blur(14px) brightness(.5);z-index:-1}
+main{max-width:480px;margin:0 auto;padding:28px 16px 40px}
+header{display:flex;align-items:center;gap:14px}
+.emb{width:64px;height:64px;border-radius:50%;background:#fff url(emblem-briefcase.png) center/100%;flex:none}
+h1,.tag,.how,h2{font-family:Roboto}
+h1{font-weight:900;font-size:30px;line-height:1}
+.tag{color:#AEB6C4;font-size:14px;font-weight:500;margin-top:5px}
+.how{color:#D5DCE8;font-size:16px;line-height:1.45;margin:16px 0 4px}
+h2{font-size:13px;font-weight:700;letter-spacing:3px;color:#AEB6C4;margin:26px 2px 12px}
+/* photo behind the whole card (the owner: "use number 3 instead"), words over a dark fade at the bottom */
+.job{position:relative;isolation:isolate;min-height:330px;display:flex;flex-direction:column;justify-content:flex-end;background:#0b0f1a;border:1px solid #ffffff26;border-radius:20px;overflow:hidden;margin-bottom:18px;box-shadow:0 10px 30px #0006}
+.ph{position:absolute;inset:0;z-index:-1;background:var(--p) var(--xy,50% 50%)/cover}
+/* the dark fade rides on the words, so the photo above them stays clear on any phone */
+.body{padding:64px 18px 18px;background:linear-gradient(180deg,#0000 0,#000b 64px,#000d 100%);text-shadow:0 1px 8px #0009}
+.t{font-size:21px;font-weight:800;line-height:1.2}
+.pay{color:#FFC21A;font-size:34px;font-weight:900;letter-spacing:-1px;line-height:1.1;margin-top:6px;white-space:nowrap}
+.pay small{font-size:15px;font-weight:800;letter-spacing:0}
+.co{color:#AEB6C4;font-size:13px;font-weight:600;margin-top:6px}
+/* logo on a dark chip in the top-right corner: readable on any photo, never pushes the title or pay */
+.logo{position:absolute;top:12px;right:12px;max-width:84px;max-height:40px;padding:8px 10px;background:#0b0f1a99;backdrop-filter:blur(8px);border-radius:12px}
+.foot{display:flex;align-items:center;justify-content:space-between;margin-top:16px;padding-top:14px;border-top:1px solid #ffffff2e}
+.by{color:#D5DCE8;font-size:13px;font-weight:600}
+.go{text-shadow:none;margin-left:auto;background:#fff;color:#0b0f1a;text-decoration:none;font-weight:900;font-size:15px;letter-spacing:1px;padding:12px 24px;border-radius:12px}
+.note{color:#8C96A8;font-size:12px;line-height:1.5;margin-top:24px;text-align:center}
+</style>
+</head>
+<body>
+<main>
+  <header><div class="emb"></div><div><h1>DALLAS TEXAS JOBS</h1><div class="tag">Dallas–Fort Worth &amp; North Texas</div></div></header>
+  <p class="how">Every job from our posts, with the pay. Tap <b>Apply</b> to go straight to the employer's own page.</p>
+
+  <h2>POSTED TODAY</h2>
+  <article class="job"><div class="ph" style="--p:url(site-dispatch.jpg);--xy:50% 50%"></div><div class="body">
+    <div class="top"><div><div class="t">Public Safety Communications Dispatcher</div>
+      <div class="pay">$28.06–$43.22<small>/hr</small></div><div class="co">City of Denton · Denton</div></div>
+      <img class="logo" src="logo-denton-white.png" alt="City of Denton"></div>
+    <div class="foot"><span class="by">Apply by Mar. 1</span><a class="go" href="https://www.governmentjobs.com/careers/dentontx/jobs/5194985-0" target="_blank" rel="noopener">APPLY →</a></div>
+  </div></article>
+  <article class="job"><div class="ph" style="--p:url(site-signal.jpg);--xy:19% 50%"></div><div class="body">
+    <div class="top"><div><div class="t">Traffic Signal Technician</div>
+      <div class="pay">$21.74–$26.63<small>/hr</small></div><div class="co">City of Allen · Allen</div></div>
+      <img class="logo" src="logo-allen-white.png" alt="City of Allen"></div>
+    <div class="foot"><span class="by">Apply by Dec. 18</span><a class="go" href="https://www.governmentjobs.com/careers/allen/jobs/5170788-0" target="_blank" rel="noopener">APPLY →</a></div>
+  </div></article>
+  <article class="job"><div class="ph" style="--p:url(site-merch.jpg);--xy:50% 50%"></div><div class="body">
+    <div class="top"><div><div class="t">Visual Merchandiser</div>
+      <div class="pay">$22.25–$24.25<small>/hr</small></div><div class="co">Target · Dallas</div></div>
+      <img class="logo" src="logo-target-white.png" alt="Target"></div>
+    <div class="foot"><a class="go" href="https://target.wd5.myworkdayjobs.com/targetcareers/job/2417-N-Haskell-Ave-DallasTX-75204-3707/Visual-Merchandiser--Dallas--TX_R0000481027" target="_blank" rel="noopener">APPLY →</a></div>
+  </div></article>
+
+  <h2>EARLIER</h2>
+  <article class="job"><div class="ph" style="--p:url(site-detention.jpg);--xy:50% 50%"></div><div class="body">
+    <div class="top"><div><div class="t">Detention Officer</div>
+      <div class="pay">$27.98<small>/hr</small></div><div class="co">Tarrant County Sheriff's Office</div></div>
+      <img class="logo" src="logo-tarrant-white.png" alt="Tarrant County"></div>
+    <div class="foot"><span class="by">Apply by Dec. 31</span><a class="go" href="https://www.governmentjobs.com/careers/tarrant/jobs/5501074-0" target="_blank" rel="noopener">APPLY →</a></div>
+  </div></article>
+  <article class="job"><div class="ph" style="--p:url(site-animal.jpg);--xy:4% 50%"></div><div class="body">
+    <div class="top"><div><div class="t">Animal Services Officer</div>
+      <div class="pay">$26.49<small>/hr</small></div><div class="co">City of Lancaster · Lancaster</div></div>
+      <img class="logo" src="logo-lancaster-white.png" alt="City of Lancaster"></div>
+    <div class="foot"><a class="go" href="https://www.governmentjobs.com/careers/lancastertx/jobs/4835624-0" target="_blank" rel="noopener">APPLY →</a></div>
+  </div></article>
+
+  <p class="note">DTXJobs isn't the employer. Pay and details come from each employer's own posting.<br>Jobs come off this page when they close.<br>Photos: Bukk, public domain; anokarina, CC BY-SA 2.0, edited; Michal Jarmoluk, CC0; Gordon Inc, CC BY 2.0; outlier dogs, CC BY 2.0, edited.</p>
+</main>
+</body>
+</html>

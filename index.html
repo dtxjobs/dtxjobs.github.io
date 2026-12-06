@@ -3,20 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DTXJobs: Dallas Texas jobs</title>
+<title>Dallas Texas Jobs</title>
 <style>
 @font-face{font-family:Montserrat;src:url("fonts/Montserrat-Variable.ttf");font-weight:100 900;font-display:swap}
 @font-face{font-family:Roboto;src:url("fonts/Roboto-Variable.ttf");font-weight:100 900;font-display:swap}
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:#000;color:#fff;font-family:Montserrat,system-ui,sans-serif}
-/* stand-in until the Orchestrator sends a Dallas photo (bg-dallas.jpg) */
-body::before{content:"";position:fixed;inset:-40px;background:url(bg-dallas.jpg) center/cover;filter:blur(14px) brightness(.5);z-index:-1}
-main{max-width:480px;margin:0 auto;padding:28px 16px 40px}
-header{display:flex;align-items:center;gap:14px}
-.emb{width:64px;height:64px;border-radius:50%;background:#fff url(emblem-briefcase.png) center/100%;flex:none}
+/* Dallas skyline, blurred, in black and white (the owner, Dec. 6: no purple or pink) */
+body::before{content:"";position:fixed;inset:-40px;background:url(bg-dallas.jpg) center/cover;filter:blur(14px) grayscale(1) brightness(.42);z-index:-1}
+main{max-width:480px;margin:0 auto;padding:76px 16px 40px} /* 76px top: clears the iPhone camera */
+header{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px}
+/* the emblem's own briefcase and skyline (emblem-art.png), solid white, no circle or DTXJOBS text */
+.emb{width:112px;aspect-ratio:600/469;flex:none;background:#fff;-webkit-mask:url(emblem-art.png) center/contain no-repeat;mask:url(emblem-art.png) center/contain no-repeat}
 h1,.tag,.how,h2{font-family:Roboto}
-h1{font-weight:900;font-size:30px;line-height:1}
-.tag{color:#AEB6C4;font-size:14px;font-weight:500;margin-top:5px}
+h1{font-weight:900;font-size:31px;line-height:1;letter-spacing:1px;-webkit-text-stroke:.7px #fff;text-shadow:0 0 16px #ffffff30,0 2px 10px #0009} /* the post titles' glow */
+/* square yellow label, not a pill (the owner picked 3) */
+.tag{display:inline-block;margin-top:10px;padding:7px 12px;border-radius:4px;background:#FFC21A;color:#000;font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:2px;box-shadow:0 0 16px rgba(255,194,26,.6),0 0 3px rgba(255,194,26,.9)}
+/* headline under the header (the owner picked 9B): only "Pay up" in green */
+.hero{margin:24px 0 4px;text-align:center}.big{font-family:Roboto;font-weight:900;font-size:27px;line-height:1.15}.big span{color:#00E676}.sub{font-family:Roboto;color:#D5DCE8;font-size:14px;line-height:1.45;margin-top:10px}
 .how{color:#D5DCE8;font-size:16px;line-height:1.45;margin:16px 0 4px}
 h2{font-size:13px;font-weight:700;letter-spacing:3px;color:#AEB6C4;margin:26px 2px 12px}
 /* photo behind the whole card (the owner: "use number 3 instead"), words over a dark fade at the bottom */
@@ -38,12 +42,12 @@ h2{font-size:13px;font-weight:700;letter-spacing:3px;color:#AEB6C4;margin:26px 2
 </head>
 <body>
 <main>
-  <header><div class="emb"></div><div><h1>DALLAS TEXAS JOBS</h1><div class="tag">Dallas–Fort Worth &amp; North Texas</div></div></header>
-  <p class="how">Every job from our posts, with the pay. Tap <b>Apply</b> to go straight to the employer's own page.</p>
+  <header><div class="emb" role="img" aria-label="Dallas Texas Jobs"></div><div><h1>DALLAS TEXAS JOBS</h1><div class="tag">Dallas–Fort Worth &amp; North Texas</div></div></header>
+  <div class="hero"><div class="big">Real DFW jobs.<br><span>Pay up</span> front.<br>One tap to apply.</div><p class="sub">APPLY takes you straight to the employer's own page.<br>Dallas Texas Jobs isn't the employer.</p></div>
 
-  <p class="how" style="margin-top:28px">No open jobs right now. New ones show up here when we post them.</p>
+  <p class="how" style="margin-top:28px;text-align:center">No open jobs right now. New ones show up here when we post them.</p>
 
-  <p class="note">DTXJobs isn't the employer. Pay and details come from each employer's own posting.<br>Jobs come off this page when they close.</p>
+  <p class="note">Dallas Texas Jobs isn't the employer. Pay and details come from each employer's own posting.<br>Jobs come off this page when they close.</p>
 </main>
 </body>
 </html>
